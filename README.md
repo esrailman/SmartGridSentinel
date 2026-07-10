@@ -4,6 +4,8 @@ A **distributed, event-driven microservices architecture** for real-time smart g
 
 ---
 
+This project was carried out in collaboration with [Hirad Khademian](https://github.com/hiradkhademian).
+
 ## 📋 Table of Contents
 
 1. [System Overview](#system-overview)
